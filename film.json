@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Il Padrino",
+    "year": 1972,
+    "genre": ["Crime","Drama"],
+    "poster": "https://m.media-amazon.com/images/I/51rGG0RzgxL._AC_SY445_.jpg",
+    "trailer": "https://www.youtube.com/embed/sY1S34973zA",
+    "rating": 4,
+    "plot": "La storia della famiglia Corleone, il patriarca Don Vito e le complesse dinamiche criminali."
+  },
+  {
+    "id": 2,
+    "title": "Titanic",
+    "year": 1997,
+    "genre": ["Romance","Drama"],
+    "poster": "https://m.media-amazon.com/images/I/51zUbui+gbL._AC_.jpg",
+    "trailer": "https://www.youtube.com/embed/zCy5WQ9S4c0",
+    "rating": 5,
+    "plot": "La storia d'amore tra Jack e Rose a bordo del famoso transatlantico."
+  },
+  {
+    "id": 3,
+    "title": "La La Land",
+    "year": 2016,
+    "genre": ["Musical","Romance"],
+    "poster": "https://m.media-amazon.com/images/I/81C0d5KxaAL._AC_SY679_.jpg",
+    "trailer": "https://www.youtube.com/embed/0pdqf4P9MB8",
+    "rating": 4,
+    "plot": "Un musicista jazz e un'aspirante attrice si innamorano mentre cercano di realizzare i loro sogni a Los Angeles."
+  },
+  {
+    "id": 4,
+    "title": "Inception",
+    "year": 2010,
+    "genre": ["Sci-Fi","Action"],
+    "poster": "https://m.media-amazon.com/images/I/51s+2MziC-L._AC_SY679_.jpg",
+    "trailer": "https://www.youtube.com/embed/YoHD9XEInc0",
+    "rating": 5,
+    "plot": "Un ladro capace di entrare nei sogni delle persone deve compiere un'impossibile 'inception' per salvare la sua famiglia."
+  },
+  {
+    "id": 5,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": ["Drama","Romance"],
+    "poster": "https://m.media-amazon.com/images/I/61oF7tN2XSL._AC_SY679_.jpg",
+    "trailer": "https://www.youtube.com/embed/bLvqoHBptjg",
+    "rating": 5,
+    "plot": "La vita straordinaria di Forrest Gump, che attraversa momenti storici e personali con innocenza e saggezza."
+  },
+  {
+    "id": 6,
+    "title": "Il Signore degli Anelli: La Compagnia dell'Anello",
+    "year": 2001,
+    "genre": ["Fantasy","Adventure"],
+    "poster": "https://m.media-amazon.com/images/I/51Qvs9i5a%2BL._AC_SY679_.jpg",
+    "trailer": "https://www.youtube.com/embed/V75dMMIW2B4",
+    "rating": 5,
+    "plot": "Un giovane hobbit, Frodo, intraprende un viaggio per distruggere un anello potente e malvagio che minaccia la Terra di Mezzo."
+  },
+  {
+    "id": 7,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": ["Sci-Fi","Drama"],
+    "poster": "https://m.media-amazon.com/images/I/71n58n4zGkL._AC_SY679_.jpg",
+    "trailer": "https://www.youtube.com/embed/zSWdZVtXT7E",
+    "rating": 5,
+    "plot": "Un gruppo di esploratori spaziali viaggia attraverso un wormhole alla ricerca di un nuovo pianeta abitabile per l'umanità."
+  }
+]
